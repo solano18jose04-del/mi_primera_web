@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>José Solano - Entrenador Personal</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <header>
+    <h1>José Solano</h1>
+    <p>De Carreto, Atlántico | Amante del ejercicio y la vida saludable</p>
+  </header>
+
+  <nav>
+    <ul>
+      <li><a href="#inicio">Inicio</a></li>
+      <li><a href="#acerca">Acerca</a></li>
+      <li><a href="#galeria">Galería</a></li>
+      <li><a href="#contacto">Contacto</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <section id="acerca">
+      <h2>Acerca de mí</h2>
+      <p>¡Hola! Me llamo José Solano, soy de Carreto, Atlántico. Me encanta hacer ejercicio, compartir rutinas y motivar a otros a llevar una vida activa. Mi meta es aprender programación para crear herramientas que ayuden a la gente a mejorar su salud.</p>
+    </section>
+
+    <section id="galeria">
+      <h2>Galería de Ejercicio y Vida Saludable</h2>
+      <div class="galeria">
+        <img src="img/ejercicio1.jpg" alt="Haciendo ejercicio" />
+        <img src="img/correr.jpg" alt="Corriendo al amanecer" />
+        <img src="img/comida-saludable.jpg" alt="Comida saludable" />
+        <img src="img/descanso.jpg" alt="Descanso y bienestar" />
+      </div>
+    </section>
+
+    <section id="contacto">
+      <h2>Contacto</h2>
+      <form id="formulario">
+        <label for="nombre">Nombre:</label>
+        <input type="text" id="nombre" name="nombre" required />
+
+        <label for="email">Correo:</label>
+        <input type="email" id="email" name="email" required />
+
+        <label for="mensaje">Mensaje:</label>
+        <textarea id="mensaje" name="mensaje" required></textarea>
+
+        <button type="submit">Enviar</button>
+      </form>
+      <p id="alertas"></p>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 José Solano - Hecho con ❤️ en Carreto, Atlántico</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
